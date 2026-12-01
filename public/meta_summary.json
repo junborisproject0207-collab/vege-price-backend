@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T03:25:20.267Z",
-  "vegetables_version": 504,
+  "updatedAt": "2026-12-01T10:52:59.385Z",
+  "vegetables_version": 505,
   "vegetables_master_total": 4403,
   "vegetable_alias_total": 5365,
   "vegetable_source_mapping_total": 2142,
-  "latest_price_total": 7273,
-  "latest_unmatched_total": 419
+  "latest_price_total": 7538,
+  "latest_unmatched_total": 508
 }
