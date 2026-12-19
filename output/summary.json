@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T18:52:39.217Z",
-  "total_price_rows": 7986,
-  "ignored_total": 1873,
-  "processed_total": 6113,
-  "matched_total": 5726,
-  "unmatched_total": 387,
-  "matched_by_source_crop_code": 5393,
-  "matched_by_source_crop_name": 12,
-  "matched_by_alias": 321
+  "generatedAt": "2026-12-19T07:52:16.179Z",
+  "total_price_rows": 9999,
+  "ignored_total": 2577,
+  "processed_total": 7422,
+  "matched_total": 6902,
+  "unmatched_total": 520,
+  "matched_by_source_crop_code": 6499,
+  "matched_by_source_crop_name": 14,
+  "matched_by_alias": 389
 }
