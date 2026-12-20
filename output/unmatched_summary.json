@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T06:15:49.893Z",
-  "unmatched_total_rows": 333,
-  "distinct_unmatched_names": 64,
-  "distinct_unmatched_codes": 77,
+  "generatedAt": "2026-12-20T18:19:46.572Z",
+  "unmatched_total_rows": 209,
+  "distinct_unmatched_names": 52,
+  "distinct_unmatched_codes": 61,
   "top_20_names": [
     {
       "key": "油菜-油菜花",
@@ -10,50 +10,6 @@
     },
     {
       "key": "珍珠柑",
-      "count": 10
-    },
-    {
-      "key": "OT曼尼薩-雙朵",
-      "count": 9
-    },
-    {
-      "key": "OT曼尼薩-三朵",
-      "count": 9
-    },
-    {
-      "key": "OT曼尼薩-多朵",
-      "count": 9
-    },
-    {
-      "key": "OT瑪丹娜-多朵",
-      "count": 9
-    },
-    {
-      "key": "OT大連-雙朵",
-      "count": 9
-    },
-    {
-      "key": "OT大連-三朵",
-      "count": 9
-    },
-    {
-      "key": "OT大連-多朵",
-      "count": 9
-    },
-    {
-      "key": "OT試金石-三朵",
-      "count": 9
-    },
-    {
-      "key": "OT試金石-多朵",
-      "count": 9
-    },
-    {
-      "key": "OT紅福特-三朵",
-      "count": 9
-    },
-    {
-      "key": "OT紅福特-多朵",
       "count": 9
     },
     {
@@ -65,24 +21,68 @@
       "count": 8
     },
     {
-      "key": "OT曼尼薩-單朵",
-      "count": 8
+      "key": "鳳梨-西瓜鳳梨",
+      "count": 5
     },
     {
-      "key": "OT瑪丹娜-三朵",
-      "count": 8
+      "key": "迥香-白",
+      "count": 5
+    },
+    {
+      "key": "OT曼尼薩-單朵",
+      "count": 5
+    },
+    {
+      "key": "OT曼尼薩-雙朵",
+      "count": 5
+    },
+    {
+      "key": "OT曼尼薩-三朵",
+      "count": 5
+    },
+    {
+      "key": "OT曼尼薩-多朵",
+      "count": 5
+    },
+    {
+      "key": "OT瑪丹娜-多朵",
+      "count": 5
     },
     {
       "key": "OT大連-單朵",
-      "count": 8
+      "count": 5
+    },
+    {
+      "key": "OT大連-雙朵",
+      "count": 5
+    },
+    {
+      "key": "OT大連-三朵",
+      "count": 5
+    },
+    {
+      "key": "OT大連-多朵",
+      "count": 5
+    },
+    {
+      "key": "OT試金石-三朵",
+      "count": 5
+    },
+    {
+      "key": "OT試金石-多朵",
+      "count": 5
     },
     {
       "key": "OT紅福特-雙朵",
-      "count": 8
+      "count": 5
     },
     {
-      "key": "OT試金石-雙朵",
-      "count": 7
+      "key": "OT紅福特-三朵",
+      "count": 5
+    },
+    {
+      "key": "OT紅福特-多朵",
+      "count": 5
     }
   ],
   "top_20_codes": [
@@ -92,58 +92,6 @@
     },
     {
       "key": "C8",
-      "count": 10
-    },
-    {
-      "key": "FE800",
-      "count": 9
-    },
-    {
-      "key": "FS632",
-      "count": 9
-    },
-    {
-      "key": "FS633",
-      "count": 9
-    },
-    {
-      "key": "FS639",
-      "count": 9
-    },
-    {
-      "key": "FS859",
-      "count": 9
-    },
-    {
-      "key": "FS872",
-      "count": 9
-    },
-    {
-      "key": "FS873",
-      "count": 9
-    },
-    {
-      "key": "FS879",
-      "count": 9
-    },
-    {
-      "key": "FS963",
-      "count": 9
-    },
-    {
-      "key": "FS969",
-      "count": 9
-    },
-    {
-      "key": "FS973",
-      "count": 9
-    },
-    {
-      "key": "FS979",
-      "count": 9
-    },
-    {
-      "key": "FU647",
       "count": 9
     },
     {
@@ -155,16 +103,68 @@
       "count": 8
     },
     {
-      "key": "FD213",
-      "count": 8
+      "key": "B8",
+      "count": 5
+    },
+    {
+      "key": "FE800",
+      "count": 5
     },
     {
       "key": "FH011",
-      "count": 8
+      "count": 5
+    },
+    {
+      "key": "FH522",
+      "count": 5
     },
     {
       "key": "FS631",
-      "count": 8
+      "count": 5
+    },
+    {
+      "key": "FS632",
+      "count": 5
+    },
+    {
+      "key": "FS633",
+      "count": 5
+    },
+    {
+      "key": "FS639",
+      "count": 5
+    },
+    {
+      "key": "FS859",
+      "count": 5
+    },
+    {
+      "key": "FS871",
+      "count": 5
+    },
+    {
+      "key": "FS872",
+      "count": 5
+    },
+    {
+      "key": "FS873",
+      "count": 5
+    },
+    {
+      "key": "FS879",
+      "count": 5
+    },
+    {
+      "key": "FS963",
+      "count": 5
+    },
+    {
+      "key": "FS969",
+      "count": 5
+    },
+    {
+      "key": "FS972",
+      "count": 5
     }
   ],
   "suggestions_top_200": [
@@ -178,96 +178,8 @@
     },
     {
       "source_crop_name": "珍珠柑",
-      "count": 10,
+      "count": 9,
       "normalized_name": "珍珠柑",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT曼尼薩-雙朵",
-      "count": 9,
-      "normalized_name": "OT曼尼薩雙朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT曼尼薩-三朵",
-      "count": 9,
-      "normalized_name": "OT曼尼薩三朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT曼尼薩-多朵",
-      "count": 9,
-      "normalized_name": "OT曼尼薩多朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT瑪丹娜-多朵",
-      "count": 9,
-      "normalized_name": "OT瑪丹娜多朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT大連-雙朵",
-      "count": 9,
-      "normalized_name": "OT大連雙朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT大連-三朵",
-      "count": 9,
-      "normalized_name": "OT大連三朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT大連-多朵",
-      "count": 9,
-      "normalized_name": "OT大連多朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT試金石-三朵",
-      "count": 9,
-      "normalized_name": "OT試金石三朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT試金石-多朵",
-      "count": 9,
-      "normalized_name": "OT試金石多朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT紅福特-三朵",
-      "count": 9,
-      "normalized_name": "OT紅福特三朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT紅福特-多朵",
-      "count": 9,
-      "normalized_name": "OT紅福特多朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -289,73 +201,129 @@
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT曼尼薩-單朵",
-      "count": 8,
-      "normalized_name": "OT曼尼薩單朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT瑪丹娜-三朵",
-      "count": 8,
-      "normalized_name": "OT瑪丹娜三朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT大連-單朵",
-      "count": 8,
-      "normalized_name": "OT大連單朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT紅福特-雙朵",
-      "count": 8,
-      "normalized_name": "OT紅福特雙朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT試金石-雙朵",
-      "count": 7,
-      "normalized_name": "OT試金石雙朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT紅福特-單朵",
-      "count": 7,
-      "normalized_name": "OT紅福特單朵",
+      "source_crop_name": "鳳梨-西瓜鳳梨",
+      "count": 5,
+      "normalized_name": "鳳梨西瓜鳳梨",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
       "source_crop_name": "迥香-白",
-      "count": 6,
+      "count": 5,
       "normalized_name": "迥香白",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT紅福特",
-      "count": 6,
-      "normalized_name": "OT紅福特",
+      "source_crop_name": "OT曼尼薩-單朵",
+      "count": 5,
+      "normalized_name": "OT曼尼薩單朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "鳳梨-西瓜鳳梨",
+      "source_crop_name": "OT曼尼薩-雙朵",
       "count": 5,
-      "normalized_name": "鳳梨西瓜鳳梨",
+      "normalized_name": "OT曼尼薩雙朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT曼尼薩-三朵",
+      "count": 5,
+      "normalized_name": "OT曼尼薩三朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT曼尼薩-多朵",
+      "count": 5,
+      "normalized_name": "OT曼尼薩多朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT瑪丹娜-多朵",
+      "count": 5,
+      "normalized_name": "OT瑪丹娜多朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT大連-單朵",
+      "count": 5,
+      "normalized_name": "OT大連單朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT大連-雙朵",
+      "count": 5,
+      "normalized_name": "OT大連雙朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT大連-三朵",
+      "count": 5,
+      "normalized_name": "OT大連三朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT大連-多朵",
+      "count": 5,
+      "normalized_name": "OT大連多朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT試金石-三朵",
+      "count": 5,
+      "normalized_name": "OT試金石三朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT試金石-多朵",
+      "count": 5,
+      "normalized_name": "OT試金石多朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT紅福特-雙朵",
+      "count": 5,
+      "normalized_name": "OT紅福特雙朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT紅福特-三朵",
+      "count": 5,
+      "normalized_name": "OT紅福特三朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT紅福特-多朵",
+      "count": 5,
+      "normalized_name": "OT紅福特多朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -369,17 +337,33 @@
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT曼尼薩",
+      "source_crop_name": "OT瑪丹娜-三朵",
       "count": 4,
-      "normalized_name": "OT曼尼薩",
+      "normalized_name": "OT瑪丹娜三朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT大連",
+      "source_crop_name": "OT試金石-雙朵",
       "count": 4,
-      "normalized_name": "OT大連",
+      "normalized_name": "OT試金石雙朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT紅福特",
+      "count": 4,
+      "normalized_name": "OT紅福特",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT紅福特-單朵",
+      "count": 4,
+      "normalized_name": "OT紅福特單朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -393,33 +377,9 @@
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT競爭者-雙朵",
+      "source_crop_name": "OT曼尼薩",
       "count": 3,
-      "normalized_name": "OT競爭者雙朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口牡丹花",
-      "count": 3,
-      "normalized_name": "進口牡丹花",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口帝王花",
-      "count": 3,
-      "normalized_name": "進口帝王花",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT試金石",
-      "count": 3,
-      "normalized_name": "OT試金石",
+      "normalized_name": "OT曼尼薩",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -449,33 +409,33 @@
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "萬壽菊",
+      "source_crop_name": "OT競爭者-雙朵",
       "count": 2,
-      "normalized_name": "萬壽菊",
+      "normalized_name": "OT競爭者雙朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "白日草",
+      "source_crop_name": "進口牡丹花",
       "count": 2,
-      "normalized_name": "白日草",
+      "normalized_name": "進口牡丹花",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "海芋-混色",
+      "source_crop_name": "OT大連",
       "count": 2,
-      "normalized_name": "海芋混色",
+      "normalized_name": "OT大連",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT競爭者-三朵",
+      "source_crop_name": "進口帝王花",
       "count": 2,
-      "normalized_name": "OT競爭者三朵",
+      "normalized_name": "進口帝王花",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -489,49 +449,41 @@
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT帕芳多-單朵",
+      "source_crop_name": "OT試金石",
       "count": 2,
-      "normalized_name": "OT帕芳多單朵",
+      "normalized_name": "OT試金石",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "萬代蘭-巨輪混色",
-      "count": 2,
-      "normalized_name": "萬代蘭巨輪混色",
+      "source_crop_name": "萬壽菊",
+      "count": 1,
+      "normalized_name": "萬壽菊",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT帕雷諾-單朵",
-      "count": 2,
-      "normalized_name": "OT帕雷諾單朵",
+      "source_crop_name": "白日草",
+      "count": 1,
+      "normalized_name": "白日草",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT帕雷諾-雙朵",
-      "count": 2,
-      "normalized_name": "OT帕雷諾雙朵",
+      "source_crop_name": "海芋-混色",
+      "count": 1,
+      "normalized_name": "海芋混色",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
     },
     {
-      "source_crop_name": "OT競爭者-多朵",
-      "count": 2,
-      "normalized_name": "OT競爭者多朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT帕芳多-雙朵",
-      "count": 2,
-      "normalized_name": "OT帕芳多雙朵",
+      "source_crop_name": "OT競爭者-三朵",
+      "count": 1,
+      "normalized_name": "OT競爭者三朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -577,9 +529,41 @@
       "suggested_name_zh": null
     },
     {
+      "source_crop_name": "OT帕芳多-單朵",
+      "count": 1,
+      "normalized_name": "OT帕芳多單朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
       "source_crop_name": "新西蘭葉",
       "count": 1,
       "normalized_name": "新西蘭葉",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "萬代蘭-巨輪混色",
+      "count": 1,
+      "normalized_name": "萬代蘭巨輪混色",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT帕雷諾-單朵",
+      "count": 1,
+      "normalized_name": "OT帕雷諾單朵",
+      "suggestion_type": "unknown",
+      "suggested_official_code": null,
+      "suggested_name_zh": null
+    },
+    {
+      "source_crop_name": "OT帕雷諾-雙朵",
+      "count": 1,
+      "normalized_name": "OT帕雷諾雙朵",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
@@ -596,86 +580,6 @@
       "source_crop_name": "OT競爭者-單朵",
       "count": 1,
       "normalized_name": "OT競爭者單朵",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "迥香-黃",
-      "count": 1,
-      "normalized_name": "迥香黃",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "龜背觀音蓮葉",
-      "count": 1,
-      "normalized_name": "龜背觀音蓮葉",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口嘉蘭",
-      "count": 1,
-      "normalized_name": "進口嘉蘭",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口小飛燕草",
-      "count": 1,
-      "normalized_name": "進口小飛燕草",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口愛麗絲-深藍色",
-      "count": 1,
-      "normalized_name": "進口愛麗絲深藍色",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口水仙花",
-      "count": 1,
-      "normalized_name": "進口水仙花",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "進口棉花",
-      "count": 1,
-      "normalized_name": "進口棉花",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT瑪丹娜",
-      "count": 1,
-      "normalized_name": "OT瑪丹娜",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "OT競爭者",
-      "count": 1,
-      "normalized_name": "OT競爭者",
-      "suggestion_type": "unknown",
-      "suggested_official_code": null,
-      "suggested_name_zh": null
-    },
-    {
-      "source_crop_name": "虎斑木葉",
-      "count": 1,
-      "normalized_name": "虎斑木葉",
       "suggestion_type": "unknown",
       "suggested_official_code": null,
       "suggested_name_zh": null
